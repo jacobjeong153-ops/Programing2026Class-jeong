@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="EGT.vcxproj" Id="206d62e2-2ee8-425e-8474-ad34735902f2" />
+</Solution>
