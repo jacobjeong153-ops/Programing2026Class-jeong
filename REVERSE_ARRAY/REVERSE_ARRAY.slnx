@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="REVERSE_ARRAY.vcxproj" Id="d8485d4c-d055-40ab-8e0a-e4555ca7cab6" />
+</Solution>
